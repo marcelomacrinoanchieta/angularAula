@@ -1,0 +1,17 @@
+<app-saudacao></app-saudacao>
+
+<div class="container-cards">
+    @for (produto of produtos; track produto.id) {
+      <app-card
+        [titulo]="produto.nome"
+        [descricao]="produto.desc"
+        [preco]="produto.valor">
+      </app-card>
+    }
+</div>
+
+<app-botao texto="Salvar" cor="#2e7d32" fonte="Verdana">Botao1</app-botao>
+
+<app-botao texto="Excluir" cor="#c62828" fonte="Georgia">Botao2</app-botao>
+
+<app-botao texto="Cancelar" cor="#616161" fonte="Courier New">Botao3</app-botao>
